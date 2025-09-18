@@ -1,0 +1,60 @@
+# Advanced TypeScript Data Validation and Transformation System
+
+## Problem Description
+Create a comprehensive TypeScript system that performs advanced data validation, transformation, and schema verification with full type safety and error handling.
+
+**Programming Language:** TypeScript (version 5.0.0 or later)
+
+## Requirements
+
+### Core Features
+1. **Schema-Based Validation System**
+   - Support for primitive types (string, number, boolean, date)
+   - Complex nested object validation
+   - Array validation with type constraints
+   - Custom validation rules and transformations
+
+2. **Type Safety and Inference**
+   - Automatic TypeScript type generation from schemas
+   - Compile-time type checking
+   - Runtime type validation with detailed error reporting
+
+3. **Data Transformation Pipeline**
+   - Input sanitization and normalization
+   - Format conversion (dates, numbers, strings)
+   - Conditional transformations based on data context
+   - Output validation and serialization
+
+4. **Error Handling and Reporting**
+   - Detailed error messages with field paths
+   - Validation error aggregation
+   - Custom error types and recovery strategies
+
+## Constraints
+- Must use TypeScript 5.0+ features
+- Support for nested objects up to 5 levels deep
+- Handle arrays with up to 1000 elements
+- Process validation rules in O(n) time complexity
+- Memory usage must not exceed 100MB for typical datasets
+
+## Function Signatures
+interface ValidationResult<T> {
+valid: boolean;
+data?: T;
+errors: ValidationError[];
+warnings: string[];
+}
+
+interface DataProcessor<T> {
+validate(input: unknown): ValidationResult<T>;
+transform(input: T): T;
+serialize(data: T): string;
+}
+
+
+## Expected Features
+- Comprehensive input validation with type coercion
+- Advanced error reporting with field-level details
+- Performance optimization for large datasets
+- Extensible validation rule system
+- Full TypeScript integration with IntelliSense support

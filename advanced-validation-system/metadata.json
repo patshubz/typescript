@@ -1,0 +1,27 @@
+{
+  "workItemId": "624362bf56ba76e24c5bf3d5a1f44b65",
+  "programming_language": ["typescript"],
+  "programming_language_version": "TypeScript 5.0.0",
+  "coding_problem_type": "Code Generation",
+  "subject_labels": ["TypeScript Development", "Data Validation", "Schema Processing", "Type Safety", "Error Handling"],
+  "problem_statement": "Create an advanced TypeScript data validation and transformation system with comprehensive schema support, type inference, and error handling capabilities.",
+  "background": "This task evaluates advanced TypeScript development skills including generic types, conditional types, schema validation, data transformation, and comprehensive error handling in enterprise applications.",
+  "dependencies_and_versions": {
+    "typescript": "5.0.0",
+    "jest": "29.0.0",
+    "ts-jest": "29.0.0",
+    "@types/jest": "29.0.0",
+    "@types/node": "20.0.0"
+  },
+  "resource_location": {
+    "problem_folder": "s3://coding-verifiers-bucket/typescript-advanced-validation-system/",
+    "solution_file_path": "solution.ts",
+    "test_file_path": "test.ts",
+    "execution_file_path": "run.sh"
+  },
+  "adherence_level": "Adheres",
+  "test_coverage": {
+    "line_coverage": "100",
+    "branch_coverage": "100"
+  }
+}

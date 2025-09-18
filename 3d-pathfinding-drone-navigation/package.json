@@ -1,0 +1,20 @@
+{
+  "name": "typescript-3d-pathfinding-drone-navigation",
+  "version": "1.0.0",
+  "description": "Advanced 3D pathfinding system for drone navigation",
+  "main": "solution.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest --coverage",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "typescript": "^5.0.0"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0",
+    "@types/jest": "^29.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

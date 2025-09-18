@@ -1,0 +1,62 @@
+# Advanced 3D Pathfinding System for Drone Navigation
+
+## Problem Description
+Refactor the code below to create a single TypeScript file that implements an extremely advanced 3D pathfinding system for drone navigation. The solution must be production-ready and self-contained in one file.
+
+**Programming Language:** TypeScript (version 5.0.0 or later)
+
+## Requirements
+
+### 1. 3D Navigation and Grid
+- Define nodes as objects with x, y, and z coordinates
+- Implement support for 26-directional movement (all adjacent cells in 3D) with accurate Euclidean cost calculations
+- Include adjusting costs for diagonal moves
+
+### 2. Dynamic Cell Costs and Risk Zones
+- Each cell in the 3D grid has a cost multiplier
+- Use multiplier of 0 for free cells, -1 for impassable obstacles, and >1 for risk zones
+- Integrate simulated machine learning risk API (as a mock function)
+
+### 3. A* Algorithm Implementation
+- Complete A* pathfinding with proper heuristic calculations
+- Support for multiple start and end points
+- Dynamic obstacle avoidance
+
+## Constraints
+- Must use TypeScript 5.0+ features (const assertions, template literals, etc.)
+- All functions must have proper type annotations
+- Error handling for edge cases and invalid inputs
+- Performance must meet O(n log n) or better complexity requirements
+- Input grid size: up to 100x100x100 cells
+- Path length: maximum 10,000 nodes
+
+## Function Signatures
+interface Point3D {
+x: number;
+y: number;
+z: number;
+}
+
+interface PathResult {
+path: Point3D[];
+totalCost: number;
+nodesExplored: number;
+success: boolean;
+errorMessage?: string;
+}
+
+function findPath(start: Point3D, end: Point3D, grid: Grid3D): PathResult;
+function calculateHeuristic(a: Point3D, b: Point3D): number;
+function getNeighbors(point: Point3D, grid: Grid3D): Point3D[];
+
+
+## Expected Features
+- 3D coordinate system with proper distance calculations
+- Dynamic pathfinding with obstacle avoidance
+- Risk assessment and cost optimization
+- Performance optimization for large grids
+- Comprehensive error handling with type safety
+
+## Examples
+Input: start = {x: 0, y: 0, z: 0}, end = {x: 5, y: 5, z: 5}, grid = 10x10x10 free space
+Output: PathResult with optimal path, total cost, and exploration metrics

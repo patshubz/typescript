@@ -1,0 +1,46 @@
+# TypeScript Path Mapping Library
+
+## Problem Description
+Build a TypeScript library that leverages **path mapping** to simplify module imports and seamlessly integrate third-party modules. The library must be compatible with both Node.js and browser environments.
+
+**Programming Language:** TypeScript (version ≥4.0)
+
+## Requirements
+1. Configure path mapping in `tsconfig.json` to alias module paths (@core/*, @utils/*, @libs/*)
+2. Write modular code using these aliases
+3. Use a bundler (Webpack or Rollup) to ensure compatibility across environments
+4. Generate test cases for the library, including edge cases, and provide expected outputs
+
+## Constraints
+- Handle invalid inputs gracefully with descriptive error messages
+- Support empty arrays, NaN values, non-numeric inputs, and undefined/null values
+- Maintain type safety throughout the implementation
+- Ensure cross-environment compatibility (Node.js and browser)
+- All functions must validate input parameters before processing
+
+## Class/Function Signatures
+export function add(a: number, b: number): number;
+export function subtract(a: number, b: number): number;
+export function logMessage(message: string): void;
+export function integrateThirdParty(data: number[]): number;
+
+
+## Expected Behavior
+- `add(a, b)`: Returns sum of two numbers, throws error for non-numeric or NaN inputs
+- `subtract(a, b)`: Returns difference of two numbers, throws error for non-numeric or NaN inputs  
+- `logMessage(message)`: Logs formatted message, throws error for non-string or empty inputs
+- `integrateThirdParty(data)`: Sums array elements using add function, logs result, throws error for empty arrays or non-numeric elements
+
+## Examples
+add(2, 3) → 5
+subtract(5, 3) → 2
+logMessage("Hello") → Console: "[LOG]: Hello"
+integrateThirdParty() → 6 (with log output)
+
+
+## Edge Cases to Handle
+- Non-numeric inputs: add("1", 2) should throw error
+- NaN inputs: add(NaN, 2) should throw error  
+- Empty messages: logMessage("") should throw error
+- Empty arrays: integrateThirdParty([]) should throw error
+- Mixed types: integrateThirdParty([1, "2", 3]) should throw error

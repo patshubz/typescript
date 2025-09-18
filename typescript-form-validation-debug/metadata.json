@@ -1,0 +1,17 @@
+{
+  "programming_language": ["typescript"],
+  "solution_file_path": ["solution.ts"],
+  "test_file_path": ["test.ts"],
+  "execution_file_path": "run.sh",
+  "task_type": "code_editing",
+  "complexity_rating": "medium",
+  "dependencies": {
+    "typescript": "^5.0.0",
+    "jest": "^29.0.0",
+    "ts-jest": "^29.0.0"
+  },
+  "test_coverage": {
+    "line_coverage": "80",
+    "branch_coverage": "60"
+  }
+}

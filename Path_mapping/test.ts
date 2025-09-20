@@ -134,7 +134,5 @@ describe('ThirdParty Integration Function', () => {
     expect(() => integrateThirdParty([1, null, 3] as any)).toThrow('All elements in the array must be numbers');
   });
 });
-// The expect function is provided by Jest in the test environment.
-// You do not need to implement it manually.
-// Remove this stub to avoid conflicts with Jest's expect.
+
 

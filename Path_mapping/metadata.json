@@ -1,0 +1,27 @@
+{
+  "workItemId": "7290786e240a1dfcf313b99ee9aa7095",
+  "workflow": "Coding Verifiable Test Cases V2 - Prompts - Static - AIT",
+  "locale": "en_US",
+  "inputData": {
+    "problem": "TypeScript Path Mapping Library with calculator, logger, and third-party integration functions"
+  },
+  "metadata": {
+    "programming_language": ["TypeScript"],
+    "programming_language_version": ">=4.0",
+    "solution_file_path": ["solution.ts"],
+    "test_file_path": ["test.ts"],
+    "execution_file_path": "run.sh",
+    "task_type": "code_editing",
+    "complexity_rating": "High",
+    "difficulty": "Hard",
+    "estimated_completion_time_minutes": 90,
+    "test_coverage": {
+      "line_coverage": "100",
+      "branch_coverage": "100"
+    },
+    "dependencies": {
+      "devDependencies": ["typescript", "ts-jest", "jest", "ts-node"]
+    }
+  },
+  "data": []
+}

@@ -1,5 +1,3 @@
-// Advanced TypeScript Data Validation and Transformation System
-
 export interface ValidationError {
   field: string;
   message: string;

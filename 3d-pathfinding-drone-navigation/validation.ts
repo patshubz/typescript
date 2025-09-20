@@ -1,4 +1,3 @@
-// Advanced 3D Pathfinding System for Drone Navigation
 export interface Point3D {
   x: number;
   y: number;
